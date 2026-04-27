@@ -1,0 +1,15 @@
+{
+  "run_at": "2026-04-27T10:23:24.584708+00:00",
+  "video": "data/video1.MP4",
+  "lat": 48.2628,
+  "lon": 25.914,
+  "mpp": 0.0385,
+  "yaw": -135.2,
+  "flow": "farneback",
+  "gps": "data/video1.ee.txt",
+  "smooth": 5.0,
+  "live": false,
+  "output": "out/farneback+smooth.1",
+  "video_fps": 29.97002997002997,
+  "video_frames": 18888
+}

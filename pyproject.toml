@@ -1,0 +1,41 @@
+[project]
+name = "vidtracker"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "opencv-python",
+    "numpy",
+    "folium",
+    "mercantile",
+    "requests",
+    "Pillow",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+]
+
+[tool.ruff]
+line-length = 100  # 100 is the new 88/79 for modern monitors
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "N", "D"] # Basic errors, Imports, Bugbear, Upgrades, Naming, Docstrings
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+    "ty>=0.0.31",
+]
+
+# [tool.ty]
+# # Target the same version you use for uv
+# python-version = "3.12"
+# # Path to your source code
+# extra-paths = ["src"]
+
+# [tool.ty.rules]
+# # You can set specific rules to error, warn, or ignore
+# unresolved-import = "error"
+# possibly-undefined-name = "warn"
+# unused-ignore-comment = "ignore"

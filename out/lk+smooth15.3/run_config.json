@@ -1,0 +1,15 @@
+{
+  "run_at": "2026-04-27T20:22:31.710237+00:00",
+  "video": "data/video1.MP4",
+  "lat": 48.2658,
+  "lon": 25.9185,
+  "mpp": 0.0385,
+  "yaw": -135.2,
+  "flow": "lk",
+  "gps": "data/video1.ee.txt",
+  "smooth": 15.0,
+  "live": true,
+  "output": "out/lk+smooth15.3",
+  "video_fps": 29.97002997002997,
+  "video_frames": 18888
+}
